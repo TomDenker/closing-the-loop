@@ -1,0 +1,16 @@
+# data, run outputs, environments, logs: never in git
+data/
+runs/
+runs_*/
+scratch_*/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+dashboard.html
+.claude/settings.local.json
+scratch_*.out
+local_key.sh
+local_voice_key.sh

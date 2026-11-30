@@ -1,0 +1,8 @@
+# Packages the project needs (versions = the ones it was built and tested with, 2026-11-29, Python 3.12).
+# Set up:  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+numpy>=2.0
+torch>=2.5
+torchvision>=0.20
+scikit-learn>=1.5
+matplotlib>=3.9
+anthropic>=2.14     # only for the runs WITH Claude (run_api.sh); the dry demo runs without it
